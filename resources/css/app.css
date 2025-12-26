@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Prose word-wrap fix */
+@layer components {
+    .prose {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        word-break: break-word;
+    }
+
+    .prose * {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+
+    .prose pre {
+        overflow-x: auto;
+        word-wrap: normal;
+        word-break: normal;
+    }
+
+    .prose code {
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+    }
+}
